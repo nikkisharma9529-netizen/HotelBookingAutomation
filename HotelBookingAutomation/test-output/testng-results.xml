@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="20" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T10:29:49 IST" name="Hotel Booking Automation Suite" finished-at="2026-12-18T10:32:03 IST" duration-ms="133761">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T10:29:49 IST" name="Hotel Booking Regression Tests" finished-at="2026-12-18T10:32:03 IST" duration-ms="133761">
+      <class name="com.hotel.tests.CustomerDetailsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:42 IST" name="setup" finished-at="2026-12-18T10:30:46 IST" duration-ms="4511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyContactFields()[pri:1, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:46 IST" name="verifyContactFields" finished-at="2026-12-18T10:30:47 IST" duration-ms="776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:47 IST" name="tearDown" finished-at="2026-12-18T10:30:48 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:48 IST" name="setup" finished-at="2026-12-18T10:30:51 IST" duration-ms="3273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterCustomerName()[pri:2, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:51 IST" name="enterCustomerName" finished-at="2026-12-18T10:30:51 IST" duration-ms="582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCustomerName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:51 IST" name="tearDown" finished-at="2026-12-18T10:30:52 IST" duration-ms="283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:52 IST" name="setup" finished-at="2026-12-18T10:30:56 IST" duration-ms="3990" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterCustomerEmail()[pri:3, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:56 IST" name="enterCustomerEmail" finished-at="2026-12-18T10:30:56 IST" duration-ms="670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCustomerEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:56 IST" name="tearDown" finished-at="2026-12-18T10:30:57 IST" duration-ms="613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:30:57 IST" name="setup" finished-at="2026-12-18T10:31:00 IST" duration-ms="3197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterCustomerPhone()[pri:4, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:31:00 IST" name="enterCustomerPhone" finished-at="2026-12-18T10:31:01 IST" duration-ms="650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterCustomerPhone -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:31:01 IST" name="tearDown" finished-at="2026-12-18T10:31:01 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:31:01 IST" name="setup" finished-at="2026-12-18T10:31:06 IST" duration-ms="4898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="enterSubjectAndMessage()[pri:5, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:31:06 IST" name="enterSubjectAndMessage" finished-at="2026-12-18T10:31:07 IST" duration-ms="966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- enterSubjectAndMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.CustomerDetailsTest@489115ef]" started-at="2026-12-18T10:31:07 IST" name="tearDown" finished-at="2026-12-18T10:31:08 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hotel.tests.CustomerDetailsTest -->
+      <class name="com.hotel.tests.BookingEndToEndTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingEndToEndTest@198b6731]" started-at="2026-12-18T10:31:52 IST" name="setup" finished-at="2026-12-18T10:31:56 IST" duration-ms="4434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="completeBookingFlow()[pri:0, instance:com.hotel.tests.BookingEndToEndTest@198b6731]" started-at="2026-12-18T10:31:56 IST" name="completeBookingFlow" finished-at="2026-12-18T10:32:03 IST" duration-ms="6433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeBookingFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingEndToEndTest@198b6731]" started-at="2026-12-18T10:32:03 IST" name="tearDown" finished-at="2026-12-18T10:32:03 IST" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hotel.tests.BookingEndToEndTest -->
+      <class name="com.hotel.tests.RoomBookingTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:27 IST" name="setup" finished-at="2026-12-18T10:30:31 IST" duration-ms="3732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRoomCards()[pri:1, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:31 IST" name="verifyRoomCards" finished-at="2026-12-18T10:30:32 IST" duration-ms="739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRoomCards -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:32 IST" name="tearDown" finished-at="2026-12-18T10:30:32 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:32 IST" name="setup" finished-at="2026-12-18T10:30:36 IST" duration-ms="4163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRoomInformation()[pri:2, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:36 IST" name="verifyRoomInformation" finished-at="2026-12-18T10:30:37 IST" duration-ms="1154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRoomInformation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:37 IST" name="tearDown" finished-at="2026-12-18T10:30:38 IST" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:38 IST" name="setup" finished-at="2026-12-18T10:30:41 IST" duration-ms="3190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBookButton()[pri:3, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:41 IST" name="verifyBookButton" finished-at="2026-12-18T10:30:42 IST" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBookButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.RoomBookingTest@15de0b3c]" started-at="2026-12-18T10:30:42 IST" name="tearDown" finished-at="2026-12-18T10:30:42 IST" duration-ms="340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hotel.tests.RoomBookingTest -->
+      <class name="com.hotel.tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:29:49 IST" name="setup" finished-at="2026-12-18T10:30:04 IST" duration-ms="14168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyTitle()[pri:1, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:04 IST" name="verifyTitle" finished-at="2026-12-18T10:30:04 IST" duration-ms="311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:04 IST" name="tearDown" finished-at="2026-12-18T10:30:07 IST" duration-ms="2713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:07 IST" name="setup" finished-at="2026-12-18T10:30:12 IST" duration-ms="5410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyURL()[pri:2, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:12 IST" name="verifyURL" finished-at="2026-12-18T10:30:12 IST" duration-ms="81" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyURL -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:12 IST" name="tearDown" finished-at="2026-12-18T10:30:13 IST" duration-ms="515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:13 IST" name="setup" finished-at="2026-12-18T10:30:17 IST" duration-ms="4294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRoomSection()[pri:3, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:17 IST" name="verifyRoomSection" finished-at="2026-12-18T10:30:18 IST" duration-ms="1219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRoomSection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:18 IST" name="tearDown" finished-at="2026-12-18T10:30:19 IST" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:19 IST" name="setup" finished-at="2026-12-18T10:30:26 IST" duration-ms="7292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyContactSection()[pri:4, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:26 IST" name="verifyContactSection" finished-at="2026-12-18T10:30:27 IST" duration-ms="825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContactSection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.HomePageTest@1d296da]" started-at="2026-12-18T10:30:27 IST" name="tearDown" finished-at="2026-12-18T10:30:27 IST" duration-ms="373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hotel.tests.HomePageTest -->
+      <class name="com.hotel.tests.BookingValidationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:08 IST" name="setup" finished-at="2026-12-18T10:31:12 IST" duration-ms="4028" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emailDataTest(java.lang.String)[pri:1, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:12 IST" name="emailDataTest" data-provider="emailData" finished-at="2026-12-18T10:31:14 IST" duration-ms="2241" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[rahul@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:14 IST" name="tearDown" finished-at="2026-12-18T10:31:14 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:14 IST" name="setup" finished-at="2026-12-18T10:31:19 IST" duration-ms="4934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emailDataTest(java.lang.String)[pri:1, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:19 IST" name="emailDataTest" data-provider="emailData" finished-at="2026-12-18T10:31:22 IST" duration-ms="2350" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@yahoo.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:22 IST" name="tearDown" finished-at="2026-12-18T10:31:22 IST" duration-ms="344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:22 IST" name="setup" finished-at="2026-12-18T10:31:26 IST" duration-ms="3776" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emailDataTest(java.lang.String)[pri:1, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:26 IST" name="emailDataTest" data-provider="emailData" finished-at="2026-12-18T10:31:27 IST" duration-ms="1654" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[abc@hotmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:27 IST" name="tearDown" finished-at="2026-12-18T10:31:28 IST" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:28 IST" name="setup" finished-at="2026-12-18T10:31:32 IST" duration-ms="3788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emailDataTest(java.lang.String)[pri:1, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:32 IST" name="emailDataTest" data-provider="emailData" finished-at="2026-12-18T10:31:33 IST" duration-ms="1823" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[invalid-email]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:33 IST" name="tearDown" finished-at="2026-12-18T10:31:34 IST" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:34 IST" name="setup" finished-at="2026-12-18T10:31:38 IST" duration-ms="4424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emailDataTest(java.lang.String)[pri:1, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:38 IST" name="emailDataTest" data-provider="emailData" finished-at="2026-12-18T10:31:41 IST" duration-ms="2343" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailDataTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:41 IST" name="tearDown" finished-at="2026-12-18T10:31:41 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:41 IST" name="setup" finished-at="2026-12-18T10:31:44 IST" duration-ms="3183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyEmptyMandatoryFieldsValidation()[pri:2, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:44 IST" name="verifyEmptyMandatoryFieldsValidation" finished-at="2026-12-18T10:31:47 IST" duration-ms="2863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmptyMandatoryFieldsValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:47 IST" name="tearDown" finished-at="2026-12-18T10:31:47 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:47 IST" name="setup" finished-at="2026-12-18T10:31:52 IST" duration-ms="4092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyWebsiteTitle()[pri:3, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:52 IST" name="verifyWebsiteTitle" finished-at="2026-12-18T10:31:52 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWebsiteTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.hotel.tests.BookingValidationTest@3857f613]" started-at="2026-12-18T10:31:52 IST" name="tearDown" finished-at="2026-12-18T10:31:52 IST" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.hotel.tests.BookingValidationTest -->
+    </test> <!-- Hotel Booking Regression Tests -->
+  </suite> <!-- Hotel Booking Automation Suite -->
+</testng-results>
